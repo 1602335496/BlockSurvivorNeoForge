@@ -1,0 +1,13 @@
+{
+  "itemGroup.blocksurvivor": "Block Survivor",
+  "item.blocksurvivor.survivor_game": "Block Survivor Game Book",
+  "item.blocksurvivor.iron_ticket": "Iron Prize Ticket",
+  "item.blocksurvivor.gold_ticket": "Gold Prize Ticket",
+  "item.blocksurvivor.diamond_ticket": "Diamond Prize Ticket",
+  "screen.blocksurvivor.title": "Block Survivor",
+  "screen.blocksurvivor.keyboard_move": "Move: %s / %s / %s / %s or arrow keys   ·   Esc to pause",
+  "screen.blocksurvivor.keyboard_menu": "Menus: arrows or Tab to select   ·   Enter to confirm   ·   Shift+Tab for previous",
+  "message.blocksurvivor.book_received": "[Block Survivor] Your game book is in your inventory. Hold it and right-click to play.",
+  "message.blocksurvivor.book_dropped": "[Block Survivor] Your inventory is full. The game book is at your feet.",
+  "message.blocksurvivor.book_failed": "[Block Survivor] The game book could not be delivered. Try /survivorbook again later."
+}

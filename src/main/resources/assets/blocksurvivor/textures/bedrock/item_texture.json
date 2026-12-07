@@ -1,0 +1,18 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_data": {
+        "sheng_xcz:survivor_game": {
+            "textures": "textures/items/book_portfolio"
+        },
+        "sheng_xcz:iron_ticket": {
+            "textures": "textures/items/iron_ticket"
+        },
+        "sheng_xcz:gold_ticket": {
+            "textures": "textures/items/gold_ticket"
+        },
+        "sheng_xcz:diamond_ticket": {
+            "textures": "textures/items/diamond_ticket"
+        }
+    },
+    "texture_name": "atlas.items"
+}

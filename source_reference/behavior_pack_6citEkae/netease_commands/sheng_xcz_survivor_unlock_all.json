@@ -1,0 +1,7 @@
+{
+    "format_version": "0.0.1",
+    "name": "survivorunlockall",
+    "description": "房主为指定在线玩家解锁全部角色，省略目标则给自己解锁",
+    "permission_level": "any",
+    "args": [{"name": "玩家", "type": "target", "default": null}]
+}

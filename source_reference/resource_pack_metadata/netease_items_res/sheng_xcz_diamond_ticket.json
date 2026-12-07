@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sheng_xcz:diamond_ticket"
+    },
+    "components": {
+      "minecraft:icon": "sheng_xcz:diamond_ticket"
+    }
+  }
+}

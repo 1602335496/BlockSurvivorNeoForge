@@ -1,0 +1,7 @@
+{
+    "format_version": "0.0.1",
+    "name": "survivorbook",
+    "description": "为自己领取一本方块幸存者游戏书",
+    "permission_level": "any",
+    "args": []
+}

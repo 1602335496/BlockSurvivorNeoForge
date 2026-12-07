@@ -1,0 +1,13 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sheng_xcz:diamond_ticket",
+      "category": "items",
+      "register_to_create_menu": true
+    },
+    "components": {
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

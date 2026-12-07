@@ -1,0 +1,11 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sheng_xcz:gold_ticket"
+    },
+    "components": {
+      "minecraft:icon": "sheng_xcz:gold_ticket"
+    }
+  }
+}

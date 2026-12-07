@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+
+        },
+        "description": {
+            "identifier": "sheng_xcz:survivor_game",
+            "category": "items",
+            "register_to_create_menu": true
+        }
+    }
+}

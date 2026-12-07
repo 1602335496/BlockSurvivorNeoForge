@@ -1,0 +1,7 @@
+{
+	"format_version": "0.0.1",
+	"name": "survivorend",
+	"description": "退出当前方块幸存者挑战",
+	"permission_level": "any",
+	"args": []
+}

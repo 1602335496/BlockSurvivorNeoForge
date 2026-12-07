@@ -1,0 +1,7 @@
+{
+	"format_version": "0.0.1",
+	"name": "survivor",
+	"description": "开启方块幸存者波次生存小游戏",
+	"permission_level": "any",
+	"args": []
+}

@@ -1,0 +1,13 @@
+{
+  "itemGroup.blocksurvivor": "方块幸存者",
+  "item.blocksurvivor.survivor_game": "方块幸存者·游戏书",
+  "item.blocksurvivor.iron_ticket": "铁抽奖券",
+  "item.blocksurvivor.gold_ticket": "金抽奖券",
+  "item.blocksurvivor.diamond_ticket": "钻石抽奖券",
+  "screen.blocksurvivor.title": "方块幸存者",
+  "screen.blocksurvivor.keyboard_move": "移动  %s / %s / %s / %s 或方向键　·　Esc 暂停",
+  "screen.blocksurvivor.keyboard_menu": "菜单  方向键或 Tab 选择　·　Enter 确认　·　Shift+Tab 上一项",
+  "message.blocksurvivor.book_received": "[方块幸存者] 游戏书已放入背包，手持右键即可开始。",
+  "message.blocksurvivor.book_dropped": "[方块幸存者] 背包已满，游戏书已掉落在脚边。",
+  "message.blocksurvivor.book_failed": "[方块幸存者] 游戏书发放失败，请稍后输入 /survivorbook 重试。"
+}
